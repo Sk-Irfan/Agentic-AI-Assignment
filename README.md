@@ -1,6 +1,7 @@
 # Agentic AI Assignment — 3 Working AI Agents
 
-**Author:** _[Put your name and roll number here]_
+**Author:** Shaik.Irfan
+**Roll Number:** 23F21A0545
 **Course:** B.Tech Final Year — Agentic AI Assignment
 
 This repository contains **3 working AI agents** built in **Python**, using the
