@@ -1,0 +1,14 @@
+John Doe
+Email: john@example.com | Phone: 12345
+
+EDUCATION
+B.Tech Computer Science, XYZ College, 2026
+
+SKILLS
+Python, HTML, worked on projects
+
+EXPERIENCE
+Did an internship where I helped the team with some tasks.
+
+PROJECTS
+Made a website.

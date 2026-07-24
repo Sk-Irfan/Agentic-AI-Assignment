@@ -1,0 +1,7 @@
+# Never upload your real API key to GitHub
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+resume_feedback.txt
